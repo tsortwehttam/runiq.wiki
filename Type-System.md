@@ -11,7 +11,7 @@ Runiq's type system is:
 * Dynamic
 * Weak
 
-## Layers
+#### Layers
 
 Runiq's type system operates over four layers:
 
