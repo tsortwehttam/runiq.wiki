@@ -131,3 +131,5 @@ Under the hood, these functions do basic JavaScript type checking and casting to
 ## Future
 
 I would like to see Runiq do more interesting things with regard to type systems. Ideally, I would like it if the type system for Runiq could be pluggable at both the global and local level.
+
+[js-types]: http://www.2ality.com/2013/09/types.html
