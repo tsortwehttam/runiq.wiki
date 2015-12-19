@@ -1,4 +1,4 @@
-Runiq is interpreted by JavaScript, and Runiq doesn't add very much of its own type-related logic. So the _tl;dr_ of Runiq's type system is: "[see JavaScript][js-types]".
+Runiq is interpreted by JavaScript, and Runiq doesn't add very much of its own type-related logic. So the _tl;dr_ of Runiq's type system is [see JavaScript][js-types].
 
 But, for the curious and/or concerned, it's worth going into more detail about how typing in Runiq works. _Note that Runiq is a work-in-progress and much of this may be subject to change._
 
