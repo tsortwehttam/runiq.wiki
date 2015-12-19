@@ -5,7 +5,7 @@ Some of what Runiq is good at requires trade-offs. In particular, Runiq has not 
 
 The reason for these "anti-features" boils down to a handful of facts:
 
-* Runiq is interpreted by JavaScript (ok, that's a deflection...)
+* Runiq is interpreted by JavaScript (ok, that's a deflection... :stuck_out_tongue: )
 * Runiq works by crunching through many, deeply nested, arrays
 * Runiq's interpreter is in need of several optimizations
 * Some of Runiq's core library could also be optimized
