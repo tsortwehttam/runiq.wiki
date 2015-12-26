@@ -2,6 +2,10 @@
 
 Welcome to the Runiq wiki!
 
+#### [Try Runiq][try]
+
+Try Runiq now, right from your web browser.
+
 #### [Syntax][syntax]
 
 An overview of Runiq syntax.
@@ -47,3 +51,4 @@ Why Runiq exists.
 [why]: https://github.com/matthewtoast/runiq/wiki/Why%3F
 [usage]: https://github.com/matthewtoast/runiq/wiki/Usage
 [dsl]: https://github.com/matthewtoast/runiq/wiki/DSL-Builder
+[try]: http://matthewtoast.github.io/runiq/
